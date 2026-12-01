@@ -23,7 +23,7 @@ const securityHeaders = [
 // Backend origin the `/api/*` proxy forwards to. Server-side only: it is read
 // here at build/start time and never exposed to the browser (no NEXT_PUBLIC_
 // prefix). Set it in `.env.local` (see `.env.example`):
-//   dev backend   https://zamnexus-hms-api-dev-3aa783b02dad.herokuapp.com
+//   dev backend   https://hms-api-dev-zvpy.onrender.com
 //   local backend http://localhost:3000
 function resolveBackendUrl(): string {
   const raw = process.env.BACKEND_URL?.trim();

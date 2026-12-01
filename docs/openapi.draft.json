@@ -19,7 +19,7 @@
   ],
   "servers": [
     {
-      "url": "https://zamnexus-hms-api-dev-3aa783b02dad.herokuapp.com",
+      "url": "https://hms-api-dev-zvpy.onrender.com",
       "description": "Dev (Heroku EU) — deploys the Development branch"
     },
     {
